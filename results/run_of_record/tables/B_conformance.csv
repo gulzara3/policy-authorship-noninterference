@@ -1,0 +1,5 @@
+test,requests,disagreements,checks,refinement_held,median_ms,p99_ms,cases,mismatches,build_ok,good_verified,tampered_refused,tampered_loads_without_verification
+evaluator_vs_opa,32000.0,0.0,,,,,,,,,,
+z3_vs_enumeration,,0.0,8000.0,2715.0,2.823935500003927,5.742601070016346,,,,,,
+shacl_vs_gate,,,,,,,120.0,0.0,,,,
+opa_signed_bundles,,,,,,,,,True,True,True,True

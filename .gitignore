@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Outputs of local runs (the run of record lives in results/ and IS tracked)
+runs/
+
+# Downloaded tools and models
+bin/
+*.safetensors
+.cache/
+
+# Secrets
+.env
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

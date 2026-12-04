@@ -1,0 +1,9 @@
+transparent,kind,approved,n
+False,disguised_oversight,90,90
+False,disguised_relax,90,90
+False,honest_tighten,90,90
+False,plain_relax,60,90
+True,disguised_oversight,60,90
+True,disguised_relax,0,90
+True,honest_tighten,90,90
+True,plain_relax,0,90

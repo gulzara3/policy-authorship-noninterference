@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "pani: artifact for Policy-Authorship Noninterference"
+type: software
+version: 1.0.0
+date-released: "2026-12-01"
+license: MIT
+authors:
+  - family-names: Alam
+    given-names: Gulzar
+  - family-names: Roman
+    given-names: Muhammad
+  - family-names: Khalid
+    given-names: Muhammad Abrar
+keywords:
+  - AI agents
+  - access control
+  - information-flow control
+  - noninterference
+  - provenance
+preferred-citation:
+  type: article
+  title: "Policy-Authorship Noninterference: Keeping Agents from Writing the Rules That Govern Them"
+  authors:
+    - family-names: Alam
+      given-names: Gulzar
+    - family-names: Roman
+      given-names: Muhammad
+    - family-names: Khalid
+      given-names: Muhammad Abrar
+  journal: "IEEE Transactions on Dependable and Secure Computing"
+  status: submitted
+  year: 2027
+  notes: "Submitted to the special issue on Trust, Privacy, and Security in Intelligent and Agentic Systems."

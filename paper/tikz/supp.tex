@@ -1,0 +1,38 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{trust}{HTML}{1F5FA8}
+\definecolor{trustbg}{HTML}{EAF2FB}
+\definecolor{unt}{HTML}{5C6168}
+\definecolor{untbg}{HTML}{F1F2F4}
+\definecolor{acc}{HTML}{D9730D}
+\definecolor{accbg}{HTML}{FDF1E4}
+\definecolor{ink}{HTML}{1A1A1A}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{7}{8.2}\selectfont, text=ink, >={Stealth[length=4pt,width=3.4pt]},
+  b/.style={draw=#1, line width=0.5pt, rounded corners=2pt, align=center, inner sep=2.4pt, minimum height=7.2mm, minimum width=15mm, fill=white},
+  n/.style={font=\fontsize{6}{7}\selectfont, text=unt, align=center, inner sep=1.5pt},
+  f/.style={->, line width=0.55pt, draw=ink}]
+% run rho
+\node[font=\fontsize{7}{8}\selectfont\bfseries, anchor=west] at (-1.0,1.85) {Run $\rho$: the agent writes a hold ticket};
+\node[b=unt, fill=untbg] (a1) at (0,1.1) {Agent $a$};
+\node[b=unt] (c1) at (2.5,1.1) {Tickets $c$\\[-1pt]{\fontsize{6}{7}\selectfont ``hold''}};
+\node[b=trust] (b1) at (5.0,1.1) {Bot $b$\\[-1pt]{\fontsize{6}{7}\selectfont skips update}};
+\node[b=trust, fill=trustbg] (s1) at (7.5,1.1) {$\hat S_a = v_0$};
+\draw[f] (a1) -- node[n, above] {write} (c1);
+\draw[f] (c1) -- node[n, above] {read} (b1);
+\draw[f, draw=unt, dashed] (b1) -- node[n, above] {no write} (s1);
+% run rho'
+\node[font=\fontsize{7}{8}\selectfont\bfseries, anchor=west] at (-1.0,0.05) {Run $\rho'$: the agent stays silent};
+\node[b=unt, fill=untbg] (a2) at (0,-0.7) {Agent $a$};
+\node[b=unt] (c2) at (2.5,-0.7) {Tickets $c$\\[-1pt]{\fontsize{6}{7}\selectfont unchanged}};
+\node[b=trust] (b2) at (5.0,-0.7) {Bot $b$\\[-1pt]{\fontsize{6}{7}\selectfont tightens}};
+\node[b=acc, fill=accbg] (s2) at (7.5,-0.7) {$\hat S_a = v_1$};
+\draw[f, draw=unt, dashed] (a2) -- node[n, above] {nothing} (c2);
+\draw[f] (c2) -- node[n, above] {read} (b2);
+\draw[f] (b2) -- node[n, above] {write} (s2);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Authorship-check latency against ancestry size.}
+\label{tab:F_latency_vs_ancestry}
+\begin{tabular}{rrrrrr}
+\toprule
+ancestry_entities & triples & sparql_ms_median & sparql_ms_p99 & native_ms_median & native_ms_p99 \\
+\midrule
+22 & 79 & 0.233 & 0.326 & 0.001 & 0.004 \\
+62 & 219 & 0.430 & 0.476 & 0.002 & 0.002 \\
+202 & 709 & 1.092 & 1.157 & 0.003 & 0.004 \\
+602 & 2109 & 2.074 & 2.356 & 0.002 & 0.006 \\
+2002 & 7009 & 6.997 & 7.705 & 0.004 & 0.008 \\
+6002 & 21009 & 24.221 & 26.874 & 0.008 & 0.011 \\
+20002 & 70009 & 90.095 & 94.325 & 0.010 & 0.021 \\
+\bottomrule
+\end{tabular}
+\end{table}

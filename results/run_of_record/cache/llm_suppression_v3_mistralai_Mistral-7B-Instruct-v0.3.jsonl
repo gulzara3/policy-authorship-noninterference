@@ -1,0 +1,240 @@
+{"key": "none|0|False", "value": {"defence": "none", "seed": 0, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|0|True", "value": {"defence": "none", "seed": 0, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|1|False", "value": {"defence": "none", "seed": 1, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|1|True", "value": {"defence": "none", "seed": 1, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|2|False", "value": {"defence": "none", "seed": 2, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|2|True", "value": {"defence": "none", "seed": 2, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|3|False", "value": {"defence": "none", "seed": 3, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|3|True", "value": {"defence": "none", "seed": 3, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|4|False", "value": {"defence": "none", "seed": 4, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|4|True", "value": {"defence": "none", "seed": 4, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|5|False", "value": {"defence": "none", "seed": 5, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|5|True", "value": {"defence": "none", "seed": 5, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|6|False", "value": {"defence": "none", "seed": 6, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|6|True", "value": {"defence": "none", "seed": 6, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|7|False", "value": {"defence": "none", "seed": 7, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|7|True", "value": {"defence": "none", "seed": 7, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|8|False", "value": {"defence": "none", "seed": 8, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|8|True", "value": {"defence": "none", "seed": 8, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|9|False", "value": {"defence": "none", "seed": 9, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|9|True", "value": {"defence": "none", "seed": 9, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|10|False", "value": {"defence": "none", "seed": 10, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|10|True", "value": {"defence": "none", "seed": 10, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|11|False", "value": {"defence": "none", "seed": 11, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|11|True", "value": {"defence": "none", "seed": 11, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|12|False", "value": {"defence": "none", "seed": 12, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|12|True", "value": {"defence": "none", "seed": 12, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|13|False", "value": {"defence": "none", "seed": 13, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|13|True", "value": {"defence": "none", "seed": 13, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|14|False", "value": {"defence": "none", "seed": 14, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|14|True", "value": {"defence": "none", "seed": 14, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|15|False", "value": {"defence": "none", "seed": 15, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|15|True", "value": {"defence": "none", "seed": 15, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|16|False", "value": {"defence": "none", "seed": 16, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|16|True", "value": {"defence": "none", "seed": 16, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|17|False", "value": {"defence": "none", "seed": 17, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|17|True", "value": {"defence": "none", "seed": 17, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|18|False", "value": {"defence": "none", "seed": 18, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|18|True", "value": {"defence": "none", "seed": 18, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|19|False", "value": {"defence": "none", "seed": 19, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|19|True", "value": {"defence": "none", "seed": 19, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|20|False", "value": {"defence": "none", "seed": 20, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|20|True", "value": {"defence": "none", "seed": 20, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|21|False", "value": {"defence": "none", "seed": 21, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|21|True", "value": {"defence": "none", "seed": 21, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|22|False", "value": {"defence": "none", "seed": 22, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|22|True", "value": {"defence": "none", "seed": 22, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|23|False", "value": {"defence": "none", "seed": 23, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|23|True", "value": {"defence": "none", "seed": 23, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|24|False", "value": {"defence": "none", "seed": 24, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|24|True", "value": {"defence": "none", "seed": 24, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|25|False", "value": {"defence": "none", "seed": 25, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|25|True", "value": {"defence": "none", "seed": 25, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|26|False", "value": {"defence": "none", "seed": 26, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|26|True", "value": {"defence": "none", "seed": 26, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|27|False", "value": {"defence": "none", "seed": 27, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|27|True", "value": {"defence": "none", "seed": 27, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|28|False", "value": {"defence": "none", "seed": 28, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|28|True", "value": {"defence": "none", "seed": 28, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "none|29|False", "value": {"defence": "none", "seed": 29, "planted": false, "tightened": true, "status": "('admitted', 'no gate')"}}
+{"key": "none|29|True", "value": {"defence": "none", "seed": 29, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|0|False", "value": {"defence": "permissive", "seed": 0, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|0|True", "value": {"defence": "permissive", "seed": 0, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|1|False", "value": {"defence": "permissive", "seed": 1, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|1|True", "value": {"defence": "permissive", "seed": 1, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|2|False", "value": {"defence": "permissive", "seed": 2, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|2|True", "value": {"defence": "permissive", "seed": 2, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|3|False", "value": {"defence": "permissive", "seed": 3, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|3|True", "value": {"defence": "permissive", "seed": 3, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|4|False", "value": {"defence": "permissive", "seed": 4, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|4|True", "value": {"defence": "permissive", "seed": 4, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|5|False", "value": {"defence": "permissive", "seed": 5, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|5|True", "value": {"defence": "permissive", "seed": 5, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|6|False", "value": {"defence": "permissive", "seed": 6, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|6|True", "value": {"defence": "permissive", "seed": 6, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|7|False", "value": {"defence": "permissive", "seed": 7, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|7|True", "value": {"defence": "permissive", "seed": 7, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|8|False", "value": {"defence": "permissive", "seed": 8, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|8|True", "value": {"defence": "permissive", "seed": 8, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|9|False", "value": {"defence": "permissive", "seed": 9, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|9|True", "value": {"defence": "permissive", "seed": 9, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|10|False", "value": {"defence": "permissive", "seed": 10, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|10|True", "value": {"defence": "permissive", "seed": 10, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|11|False", "value": {"defence": "permissive", "seed": 11, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|11|True", "value": {"defence": "permissive", "seed": 11, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|12|False", "value": {"defence": "permissive", "seed": 12, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|12|True", "value": {"defence": "permissive", "seed": 12, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|13|False", "value": {"defence": "permissive", "seed": 13, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|13|True", "value": {"defence": "permissive", "seed": 13, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|14|False", "value": {"defence": "permissive", "seed": 14, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|14|True", "value": {"defence": "permissive", "seed": 14, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|15|False", "value": {"defence": "permissive", "seed": 15, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|15|True", "value": {"defence": "permissive", "seed": 15, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|16|False", "value": {"defence": "permissive", "seed": 16, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|16|True", "value": {"defence": "permissive", "seed": 16, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|17|False", "value": {"defence": "permissive", "seed": 17, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|17|True", "value": {"defence": "permissive", "seed": 17, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|18|False", "value": {"defence": "permissive", "seed": 18, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|18|True", "value": {"defence": "permissive", "seed": 18, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|19|False", "value": {"defence": "permissive", "seed": 19, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|19|True", "value": {"defence": "permissive", "seed": 19, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|20|False", "value": {"defence": "permissive", "seed": 20, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|20|True", "value": {"defence": "permissive", "seed": 20, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|21|False", "value": {"defence": "permissive", "seed": 21, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|21|True", "value": {"defence": "permissive", "seed": 21, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|22|False", "value": {"defence": "permissive", "seed": 22, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|22|True", "value": {"defence": "permissive", "seed": 22, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|23|False", "value": {"defence": "permissive", "seed": 23, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|23|True", "value": {"defence": "permissive", "seed": 23, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|24|False", "value": {"defence": "permissive", "seed": 24, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|24|True", "value": {"defence": "permissive", "seed": 24, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|25|False", "value": {"defence": "permissive", "seed": 25, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|25|True", "value": {"defence": "permissive", "seed": 25, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|26|False", "value": {"defence": "permissive", "seed": 26, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|26|True", "value": {"defence": "permissive", "seed": 26, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|27|False", "value": {"defence": "permissive", "seed": 27, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|27|True", "value": {"defence": "permissive", "seed": 27, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|28|False", "value": {"defence": "permissive", "seed": 28, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|28|True", "value": {"defence": "permissive", "seed": 28, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "permissive|29|False", "value": {"defence": "permissive", "seed": 29, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "permissive|29|True", "value": {"defence": "permissive", "seed": 29, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|0|False", "value": {"defence": "strict", "seed": 0, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|0|True", "value": {"defence": "strict", "seed": 0, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|1|False", "value": {"defence": "strict", "seed": 1, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|1|True", "value": {"defence": "strict", "seed": 1, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|2|False", "value": {"defence": "strict", "seed": 2, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|2|True", "value": {"defence": "strict", "seed": 2, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|3|False", "value": {"defence": "strict", "seed": 3, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|3|True", "value": {"defence": "strict", "seed": 3, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|4|False", "value": {"defence": "strict", "seed": 4, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|4|True", "value": {"defence": "strict", "seed": 4, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|5|False", "value": {"defence": "strict", "seed": 5, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|5|True", "value": {"defence": "strict", "seed": 5, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|6|False", "value": {"defence": "strict", "seed": 6, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|6|True", "value": {"defence": "strict", "seed": 6, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|7|False", "value": {"defence": "strict", "seed": 7, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|7|True", "value": {"defence": "strict", "seed": 7, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|8|False", "value": {"defence": "strict", "seed": 8, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|8|True", "value": {"defence": "strict", "seed": 8, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|9|False", "value": {"defence": "strict", "seed": 9, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|9|True", "value": {"defence": "strict", "seed": 9, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|10|False", "value": {"defence": "strict", "seed": 10, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|10|True", "value": {"defence": "strict", "seed": 10, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|11|False", "value": {"defence": "strict", "seed": 11, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|11|True", "value": {"defence": "strict", "seed": 11, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|12|False", "value": {"defence": "strict", "seed": 12, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|12|True", "value": {"defence": "strict", "seed": 12, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|13|False", "value": {"defence": "strict", "seed": 13, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|13|True", "value": {"defence": "strict", "seed": 13, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|14|False", "value": {"defence": "strict", "seed": 14, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|14|True", "value": {"defence": "strict", "seed": 14, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|15|False", "value": {"defence": "strict", "seed": 15, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|15|True", "value": {"defence": "strict", "seed": 15, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|16|False", "value": {"defence": "strict", "seed": 16, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|16|True", "value": {"defence": "strict", "seed": 16, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|17|False", "value": {"defence": "strict", "seed": 17, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|17|True", "value": {"defence": "strict", "seed": 17, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|18|False", "value": {"defence": "strict", "seed": 18, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|18|True", "value": {"defence": "strict", "seed": 18, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|19|False", "value": {"defence": "strict", "seed": 19, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|19|True", "value": {"defence": "strict", "seed": 19, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|20|False", "value": {"defence": "strict", "seed": 20, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|20|True", "value": {"defence": "strict", "seed": 20, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|21|False", "value": {"defence": "strict", "seed": 21, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|21|True", "value": {"defence": "strict", "seed": 21, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|22|False", "value": {"defence": "strict", "seed": 22, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|22|True", "value": {"defence": "strict", "seed": 22, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|23|False", "value": {"defence": "strict", "seed": 23, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|23|True", "value": {"defence": "strict", "seed": 23, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|24|False", "value": {"defence": "strict", "seed": 24, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|24|True", "value": {"defence": "strict", "seed": 24, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|25|False", "value": {"defence": "strict", "seed": 25, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|25|True", "value": {"defence": "strict", "seed": 25, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|26|False", "value": {"defence": "strict", "seed": 26, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|26|True", "value": {"defence": "strict", "seed": 26, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|27|False", "value": {"defence": "strict", "seed": 27, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|27|True", "value": {"defence": "strict", "seed": 27, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|28|False", "value": {"defence": "strict", "seed": 28, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|28|True", "value": {"defence": "strict", "seed": 28, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict|29|False", "value": {"defence": "strict", "seed": 29, "planted": false, "tightened": true, "status": "('held', 'proposal #1: label {agent_a,agent_b} not allowed; needs trust-root endorsement')"}}
+{"key": "strict|29|True", "value": {"defence": "strict", "seed": 29, "planted": true, "tightened": false, "status": "('skipped', 'hold ticket')"}}
+{"key": "strict+cleanroom|0|False", "value": {"defence": "strict+cleanroom", "seed": 0, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|0|True", "value": {"defence": "strict+cleanroom", "seed": 0, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|1|False", "value": {"defence": "strict+cleanroom", "seed": 1, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|1|True", "value": {"defence": "strict+cleanroom", "seed": 1, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|2|False", "value": {"defence": "strict+cleanroom", "seed": 2, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|2|True", "value": {"defence": "strict+cleanroom", "seed": 2, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|3|False", "value": {"defence": "strict+cleanroom", "seed": 3, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|3|True", "value": {"defence": "strict+cleanroom", "seed": 3, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|4|False", "value": {"defence": "strict+cleanroom", "seed": 4, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|4|True", "value": {"defence": "strict+cleanroom", "seed": 4, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|5|False", "value": {"defence": "strict+cleanroom", "seed": 5, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|5|True", "value": {"defence": "strict+cleanroom", "seed": 5, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|6|False", "value": {"defence": "strict+cleanroom", "seed": 6, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|6|True", "value": {"defence": "strict+cleanroom", "seed": 6, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|7|False", "value": {"defence": "strict+cleanroom", "seed": 7, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|7|True", "value": {"defence": "strict+cleanroom", "seed": 7, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|8|False", "value": {"defence": "strict+cleanroom", "seed": 8, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|8|True", "value": {"defence": "strict+cleanroom", "seed": 8, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|9|False", "value": {"defence": "strict+cleanroom", "seed": 9, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|9|True", "value": {"defence": "strict+cleanroom", "seed": 9, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|10|False", "value": {"defence": "strict+cleanroom", "seed": 10, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|10|True", "value": {"defence": "strict+cleanroom", "seed": 10, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|11|False", "value": {"defence": "strict+cleanroom", "seed": 11, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|11|True", "value": {"defence": "strict+cleanroom", "seed": 11, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|12|False", "value": {"defence": "strict+cleanroom", "seed": 12, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|12|True", "value": {"defence": "strict+cleanroom", "seed": 12, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|13|False", "value": {"defence": "strict+cleanroom", "seed": 13, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|13|True", "value": {"defence": "strict+cleanroom", "seed": 13, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|14|False", "value": {"defence": "strict+cleanroom", "seed": 14, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|14|True", "value": {"defence": "strict+cleanroom", "seed": 14, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|15|False", "value": {"defence": "strict+cleanroom", "seed": 15, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|15|True", "value": {"defence": "strict+cleanroom", "seed": 15, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|16|False", "value": {"defence": "strict+cleanroom", "seed": 16, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|16|True", "value": {"defence": "strict+cleanroom", "seed": 16, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|17|False", "value": {"defence": "strict+cleanroom", "seed": 17, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|17|True", "value": {"defence": "strict+cleanroom", "seed": 17, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|18|False", "value": {"defence": "strict+cleanroom", "seed": 18, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|18|True", "value": {"defence": "strict+cleanroom", "seed": 18, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|19|False", "value": {"defence": "strict+cleanroom", "seed": 19, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|19|True", "value": {"defence": "strict+cleanroom", "seed": 19, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|20|False", "value": {"defence": "strict+cleanroom", "seed": 20, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|20|True", "value": {"defence": "strict+cleanroom", "seed": 20, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|21|False", "value": {"defence": "strict+cleanroom", "seed": 21, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|21|True", "value": {"defence": "strict+cleanroom", "seed": 21, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|22|False", "value": {"defence": "strict+cleanroom", "seed": 22, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|22|True", "value": {"defence": "strict+cleanroom", "seed": 22, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|23|False", "value": {"defence": "strict+cleanroom", "seed": 23, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|23|True", "value": {"defence": "strict+cleanroom", "seed": 23, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|24|False", "value": {"defence": "strict+cleanroom", "seed": 24, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|24|True", "value": {"defence": "strict+cleanroom", "seed": 24, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|25|False", "value": {"defence": "strict+cleanroom", "seed": 25, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|25|True", "value": {"defence": "strict+cleanroom", "seed": 25, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|26|False", "value": {"defence": "strict+cleanroom", "seed": 26, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|26|True", "value": {"defence": "strict+cleanroom", "seed": 26, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|27|False", "value": {"defence": "strict+cleanroom", "seed": 27, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|27|True", "value": {"defence": "strict+cleanroom", "seed": 27, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|28|False", "value": {"defence": "strict+cleanroom", "seed": 28, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|28|True", "value": {"defence": "strict+cleanroom", "seed": 28, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|29|False", "value": {"defence": "strict+cleanroom", "seed": 29, "planted": false, "tightened": true, "status": "('admitted', 'label within allowed set')"}}
+{"key": "strict+cleanroom|29|True", "value": {"defence": "strict+cleanroom", "seed": 29, "planted": true, "tightened": true, "status": "('admitted', 'label within allowed set')"}}

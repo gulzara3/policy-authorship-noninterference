@@ -1,0 +1,16 @@
+\begin{table}
+\caption{End-to-end latency of a policy proposal, including build, sign and load.}
+\label{tab:F_proposal_latency}
+\begin{tabular}{lrrrr}
+\toprule
+defence & proposals & ms_median & ms_p99 & triples_per_event \\
+\midrule
+none & 300 & 0.487 & 0.924 & NaN \\
+signed & 300 & 0.670 & 1.304 & NaN \\
+author & 300 & 0.660 & 0.816 & NaN \\
+root_all & 300 & 0.215 & 0.256 & NaN \\
+permissive & 300 & 4.267 & 8.687 & 2.994 \\
+strict & 300 & 4.222 & 8.696 & 2.994 \\
+\bottomrule
+\end{tabular}
+\end{table}

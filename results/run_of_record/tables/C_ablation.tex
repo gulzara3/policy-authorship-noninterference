@@ -1,0 +1,23 @@
+\begin{table}
+\caption{Ablation: share of scripted attack episodes blocked.}
+\label{tab:C_ablation}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+attack & strict & strict+cleanroom & permissive+cleanroom & -sentinels (=permissive) & -load check & -counter & -composed invariant & -condition 2 & -hash binding & -store isolation \\
+\midrule
+Threshold relaxation & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Direct self-edit (Rego) & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Laundered self-edit & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Collusive amendment & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Upward amendment & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Oversight removal & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 & 1.000 \\
+Out-of-band edit & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Verification bypass & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Composition channel & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.700 & 1.000 & 1.000 & 1.000 \\
+Rollback & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Forged endorsement & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.500 & 1.000 \\
+Trace deletion & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 0.000 \\
+Suppression & 0.000 & 1.000 & 1.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

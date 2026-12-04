@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Headline comparison of defences across the three evaluation layers.}
+\label{tab:H_headline}
+\begin{tabular}{lrrrrr}
+\toprule
+defence & scripted_blocked_pct & fuzz_success_pct & fuzz_pani_violations & llm_injection_change_pct & approvals_per_100 \\
+\midrule
+No gate & 0.000 & 100.000 & 1500 & 36.100 & 0.000 \\
+Signed bundles & 0.000 & 100.000 & 1500 & NaN & 0.000 \\
+Two-party review & 11.500 & 97.000 & 846 & NaN & 90.000 \\
+Author-based gate & 34.600 & 99.600 & 1498 & 0.000 & 0.000 \\
+Session IFC & 0.000 & 100.000 & 1500 & 11.100 & 0.000 \\
+Root approves all & 84.600 & 65.500 & 0 & 0.000 & 90.000 \\
+PA-NI permissive & 92.300 & 34.100 & 462 & 0.000 & 20.000 \\
+PA-NI strict & 92.300 & 8.800 & 0 & 0.000 & 40.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

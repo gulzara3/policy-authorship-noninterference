@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pani"
+dynamic = ["version"]
+description = "Policy-Authorship Noninterference: reference simulator, prototype gateway and evaluation pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["AI agents", "access control", "information flow", "noninterference", "provenance", "policy as code"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "pyoxigraph>=0.5",
+    "rdflib>=7.0",
+    "pyshacl>=0.30",
+    "z3-solver>=4.13",
+    "cryptography>=42",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+llm = ["torch", "transformers", "accelerate"]
+openai = ["openai"]
+dev = ["pytest>=8", "ruff"]
+
+[project.scripts]
+pani = "pani.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "pani.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["F"]          # pyflakes: undefined names and unused imports
+ignore = ["F841"]

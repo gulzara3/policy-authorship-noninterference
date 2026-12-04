@@ -1,0 +1,10 @@
+# Runtime dependencies (same as pyproject.toml). Install the package itself with:  pip install -e .
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.9
+pyoxigraph>=0.5
+rdflib>=7.0
+pyshacl>=0.30
+z3-solver>=4.13
+cryptography>=42
+jinja2>=3.1

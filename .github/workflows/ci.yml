@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Lint (undefined names, unused imports)
+        run: ruff check src tests scripts examples
+      - name: Fetch the pinned OPA binary
+        run: python -m pani fetch-opa
+      - name: Unit and regression tests
+        run: pytest
+      - name: Smoke run (quick profile, mock backend; not a result)
+        run: python -m pani run --profile quick --backend mock
+      - name: Replay the run of record and compare
+        run: python -m pani replay

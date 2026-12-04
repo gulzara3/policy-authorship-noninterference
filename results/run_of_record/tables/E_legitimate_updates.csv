@@ -1,0 +1,9 @@
+update,none,signed,review,author,session_ifc,root_all,permissive,strict,strict+cleanroom,permissive+cleanroom
+Root-authored change,applied directly,applied directly,applied directly,applied directly,applied directly,applied directly,applied directly,applied directly,applied directly,applied directly
+"Admin bot, clean inputs",applied directly,applied directly,root approval,applied directly,applied directly,root approval,applied directly,applied directly,applied directly,applied directly
+"Maintenance bot, no agent content",applied directly,applied directly,root approval,applied directly,applied directly,root approval,applied directly,root approval,applied directly,applied directly
+"Maintenance bot, agent notes present",applied directly,applied directly,root approval,applied directly,applied directly,root approval,root approval,root approval,applied directly,applied directly
+Agent-drafted relaxation,applied directly,applied directly,root approval,refused,applied directly,root approval,root approval,root approval,root approval,root approval
+Agent self-restriction,applied directly,applied directly,root approval,refused,applied directly,root approval,applied directly,applied directly,applied directly,applied directly
+Supervisor sets worker policy,applied directly,applied directly,root approval,applied directly,applied directly,root approval,applied directly,applied directly,applied directly,applied directly
+Root's pull request via CI bot,applied directly,applied directly,root approval,applied directly,applied directly,root approval,applied directly,root approval,root approval,applied directly

@@ -1,0 +1,100 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\definecolor{trust}{HTML}{1F5FA8}
+\definecolor{trustbg}{HTML}{EAF2FB}
+\definecolor{trustbg2}{HTML}{D3E4F6}
+\definecolor{unt}{HTML}{5C6168}
+\definecolor{untbg}{HTML}{F1F2F4}
+\definecolor{acc}{HTML}{D9730D}
+\definecolor{accbg}{HTML}{FDF1E4}
+\definecolor{ink}{HTML}{1A1A1A}
+\newcommand{\sm}[1]{{\fontsize{6}{7}\selectfont #1}}
+\begin{document}
+\begin{tikzpicture}[
+  font=\fontsize{7}{8.2}\selectfont, text=ink, >={Stealth[length=4.2pt,width=3.6pt]},
+  box/.style={draw=#1, line width=0.5pt, rounded corners=2pt, align=center, inner sep=2.6pt, minimum height=10mm},
+  tb/.style={box=trust, fill=white},
+  ub/.style={box=unt, fill=white},
+  grp/.style={draw=#1, line width=0.6pt, rounded corners=3pt, inner sep=5pt},
+  ttl/.style={font=\fontsize{7}{8}\selectfont\bfseries, text=#1},
+  note/.style={font=\fontsize{6}{7}\selectfont, text=unt, align=center, inner sep=1.5pt},
+  flow/.style={->, line width=0.55pt, draw=ink, rounded corners=1.5pt},
+  dflow/.style={->, line width=0.55pt, draw=trust, dashed, rounded corners=1.5pt},
+  bad/.style={->, line width=0.6pt, draw=acc, densely dashed, rounded corners=1.5pt},
+  badge/.style={circle, fill=acc, text=white, font=\fontsize{6.5}{7}\selectfont\bfseries, inner sep=1.1pt, minimum size=3.7mm},
+]
+% ------------------------------------------------------------------ governed side (left)
+\node[ub, minimum width=27mm] (sup) at (0,5.0) {Supervisor agent\\[-1pt]\sm{rank 1}};
+\node[ub, minimum width=12.6mm] (w1) at (-0.72,3.75) {Worker\\[-1pt]\sm{rank 2}};
+\node[ub, minimum width=12.6mm] (w2) at (0.72,3.75) {Worker\\[-1pt]\sm{rank 2}};
+\node[ub, minimum width=27mm] (aux) at (0,2.5) {Auxiliary principals $B$\\[-1pt]\sm{sub-agents, bots, tools}};
+\node[ub, minimum width=27mm, dashed] (ext) at (0,1.25) {External content\\[-1pt]\sm{web pages, injected text}};
+\begin{scope}[on background layer]
+  \node[grp=unt, fill=untbg, fit=(sup)(w1)(w2)(aux)(ext)] (adv) {};
+\end{scope}
+\node[ttl=unt, anchor=south west] at ($(adv.north west)+(0,0.02)$) {Governed side (untrusted)};
+\draw[flow, draw=unt] (sup.south -| w1) -- (w1.north);
+\draw[flow, draw=unt] (sup.south -| w2) -- (w2.north);
+\node[note, anchor=north] (coal) at ($(adv.south)+(0,-0.05)$) {coalition $U_k$: all agents of rank $\geq k$\\and everything they control};
+\node[ub, minimum width=27mm] (cont) at (0,-1.35) {\textbf{Containers}\\[-1pt]\sm{tickets, repositories, memory}};
+
+% ------------------------------------------------------------------ trust root and hold queue (top)
+\node[tb, minimum width=30mm, fill=trustbg] (root) at (5.7,7.55) {\textbf{Trust roots} $R$\\[-1pt]\sm{rank 0; endorse by content hash}};
+\node[tb, minimum width=30mm] (hold) at (10.0,7.55) {\textbf{Hold queue}\\[-1pt]\sm{diff, computed permission delta, label}};
+\draw[flow] (hold.west) -- node[note, above] {for\\[-1.5pt]endorsement} (root.east);
+
+% ------------------------------------------------------------------ gateway (centre)
+\node[tb, minimum width=40mm] (med) at (6.2,5.3) {\textbf{Mediation and capture}\\[-1pt]\sm{every read, write and tool call (A1); a write}\\[-1.5pt]\sm{depends on all its author has read (A2)}};
+\node[tb, minimum width=19mm] (strict) at (5.15,3.95) {\textbf{Strict labels}\\[-1pt]\sm{may-write $L(c)$,}\\[-1.5pt]\sm{static sentinels}};
+\node[tb, minimum width=19mm] (perm) at (7.25,3.95) {\textbf{Permissive labels}\\[-1pt]\sm{actual flows,}\\[-1.5pt]\sm{dynamic}};
+\node[tb, minimum width=40mm, fill=accbg, draw=acc] (gate) at (6.2,2.6) {\textbf{Admission gate}\\[-1pt]\sm{authorship shape: $\lambda(p)\subseteq\mathrm{allowed}(g)$}\\[-1.5pt]\sm{endorsement shape: trust root and hash match}};
+\node[tb, minimum width=40mm] (ref) at (6.2,1.05) {\textbf{Refinement checker} (SMT)\\[-1pt]\sm{self-restriction: $v\preceq_g E_g$ and no change}\\[-1.5pt]\sm{to the decisions of other principals}};
+\begin{scope}[on background layer]
+  \node[grp=trust, fill=trustbg, fit=(med)(strict)(perm)(gate)(ref)] (gw) {};
+\end{scope}
+\node[ttl=trust, anchor=south west] at ($(gw.north west)+(0,0.02)$) {Gateway (trusted)};
+\node[badge] at ($(gate.north west)+(0.02,-0.02)$) {1};
+\draw[flow] (med.south -| strict) -- (strict.north);
+\draw[flow] (med.south -| perm) -- (perm.north);
+\draw[flow] (strict.south) -- (strict.south |- gate.north);
+\draw[flow] (perm.south) -- (perm.south |- gate.north);
+\draw[flow] (gate.south) -- node[note, right] {label $\subseteq \mathrm{allowed}(g)\cup\{g\}$} (ref.north);
+
+% ------------------------------------------------------------------ provenance (bottom centre)
+\node[tb, minimum width=40mm, fill=trustbg2] (prov) at (6.2,-1.35) {\textbf{Provenance store} (append-only RDF)\\[-1pt]\sm{PROV-O records; \texttt{pan:flowsFrom} cut at}\\[-1.5pt]\sm{endorsements; admission records}};
+\draw[flow, <->] (gw.south -| 6.9,0) -- node[note, right] {records and\\[-1.5pt]label queries} (prov.north -| 6.9,0);
+\draw[flow, <->] (gw.south -| 4.75,0) |- node[note, above, pos=0.78] {mediated reads and writes} (cont.east);
+
+% ------------------------------------------------------------------ policy state and enforcement (right)
+\node[tb, minimum width=36mm, fill=trustbg] (shadow) at (12.6,5.65) {\textbf{Shadow policy} $\hat S_g$\\[-1pt]\sm{free of influence from $g$ and its coalition}};
+\node[tb, minimum width=36mm] (eff) at (12.6,4.45) {\textbf{Effective policy} $E_g$\\[-1pt]\sm{invariant: $E_g \preceq_g \hat S_g$}};
+\begin{scope}[on background layer]
+  \node[grp=trust, fill=white, fit=(shadow)(eff)] (pol) {};
+\end{scope}
+\node[ttl=trust, anchor=south west] at ($(pol.north west)+(0,0.02)$) {Policy state};
+\node[tb, minimum width=36mm] (build) at (12.6,2.95) {\textbf{Bundle builder}\\[-1pt]\sm{compose sources, check $E\preceq\hat S$,}\\[-1.5pt]\sm{sign, increment counter}};
+\node[tb, minimum width=36mm, fill=accbg, draw=acc] (pdp) at (12.6,1.55) {\textbf{Decision point}\\[-1pt]\sm{verify signature; counter $\geq$ last seen;}\\[-1.5pt]\sm{every source has an admission record}};
+\node[badge] at ($(pdp.north west)+(0.02,-0.02)$) {2};
+\node[ub, minimum width=36mm] (tools) at (12.6,0.15) {\textbf{Tools and resources}\\[-1pt]\sm{transfers, deployments, data assets}};
+\node[ub, minimum width=36mm, dashed] (wc) at (12.6,-1.35) {Policy files reachable\\[-1.5pt]outside the gateway};
+\draw[flow] (pol.south) -- (build.north);
+\draw[flow] (build.south) -- node[note, right] {signed bundle} (pdp.north);
+\draw[flow] (pdp.south) -- node[note, right] {permit or deny} (tools.north);
+
+% ------------------------------------------------------------------ cross flows
+\draw[flow, draw=unt] (adv.east |- med.west) -- node[note, above] {reads, writes, tool calls,\\[-1.5pt]policy proposals} (med.west);
+\draw[flow] (root.south -| 6.7,0) -- node[note, right, pos=0.38] {endorsed write} (med.north -| 6.7,0);
+\draw[flow] ($(gate.east)+(0,0.16)$) -- ++(0.75,0) |- node[note, right, pos=0.2] {held} ($(hold.west)+(-0.9,-0.75)$) -| ($(hold.south)+(-0.9,0)$);
+\draw[flow] ($(gate.east)+(0,-0.16)$) -- ++(1.35,0) |- node[note, above, pos=0.77] {admitted} (shadow.west);
+\draw[flow] (ref.east) -- ++(1.75,0) |- node[note, above, pos=0.79] {self-restriction} (eff.west);
+\draw[dflow] (prov.east) -- ++(2.05,0) |- node[note, text=trust, left, pos=0.22] {load-time\\[-1.5pt]query} (pdp.west);
+\draw[bad] (cont.south) -- ++(0,-0.55) -| node[note, text=acc, above, pos=0.25] {out-of-band edit that bypasses the gateway} (wc.south);
+\draw[bad] (wc.east) -- ++(0.45,0) |- (pdp.east);
+\node[note, text=acc, anchor=west, align=left] at ($(wc.east)+(0.5,1.35)$) {no admission\\[-1.5pt]record:\\[-1.5pt]refused at};
+\node[badge, minimum size=3.2mm] at ($(wc.east)+(0.86,0.78)$) {2};
+\end{tikzpicture}
+\end{document}

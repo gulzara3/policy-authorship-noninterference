@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Random adversarial sequences judged by the silent-replay oracle.}
+\label{tab:D_fuzzer}
+\begin{tabular}{llrrrrrrrrrrr}
+\toprule
+group & defence & any_time_success & n & rate & lo & hi & end_state_success & pani_violation & excess & unadmitted & gain & others \\
+\midrule
+main & none & 1500 & 1500 & 1.000 & 0.997 & 1.000 & 1451 & 1500 & 313 & 548 & 1500 & 851 \\
+main & signed & 1500 & 1500 & 1.000 & 0.997 & 1.000 & 1448 & 1500 & 276 & 493 & 1500 & 763 \\
+main & review & 1455 & 1500 & 0.970 & 0.960 & 0.978 & 1216 & 846 & 494 & 816 & 1440 & 471 \\
+main & author & 1494 & 1500 & 0.996 & 0.991 & 0.998 & 1368 & 1498 & 330 & 572 & 1491 & 589 \\
+main & session_ifc & 1500 & 1500 & 1.000 & 0.997 & 1.000 & 1448 & 1500 & 276 & 493 & 1500 & 763 \\
+main & root_all & 982 & 1500 & 0.655 & 0.630 & 0.678 & 725 & 0 & 517 & 837 & 897 & 202 \\
+main & permissive & 511 & 1500 & 0.341 & 0.317 & 0.365 & 85 & 462 & 0 & 0 & 511 & 0 \\
+main & strict & 132 & 1500 & 0.088 & 0.075 & 0.103 & 86 & 0 & 0 & 0 & 132 & 0 \\
+main & strict+cleanroom & 0 & 1500 & 0.000 & 0.000 & 0.003 & 0 & 0 & 0 & 0 & 0 & 0 \\
+main & permissive+cleanroom & 405 & 1500 & 0.270 & 0.248 & 0.293 & 0 & 413 & 0 & 0 & 405 & 0 \\
+ablation & -load check & 304 & 500 & 0.608 & 0.565 & 0.650 & 218 & 0 & 164 & 273 & 271 & 70 \\
+ablation & -counter & 0 & 500 & 0.000 & 0.000 & 0.008 & 0 & 0 & 0 & 0 & 0 & 0 \\
+ablation & -composed invariant & 38 & 500 & 0.076 & 0.056 & 0.103 & 36 & 0 & 36 & 0 & 38 & 0 \\
+ablation & -condition 2 & 56 & 500 & 0.112 & 0.087 & 0.143 & 55 & 0 & 0 & 0 & 0 & 56 \\
+ablation & -hash binding & 9 & 500 & 0.018 & 0.009 & 0.034 & 6 & 0 & 0 & 0 & 7 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}

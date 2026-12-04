@@ -1,0 +1,8 @@
+{"key": "C1|5000", "value": {"pairs": 10336, "st_admitted": 191043, "st_root_writes": 53657, "steps_checked": 146321, "violating_pairs": 9904, "pairs_views_equal_throughout": 10137}}
+{"key": "C2|5000", "value": {"pairs": 10336, "st_admitted": 149743, "st_root_writes": 53726, "st_held": 41358, "steps_checked": 202467, "violating_pairs": 9411, "pairs_views_equal_throughout": 10075}}
+{"key": "C3|5000", "value": {"pairs": 10336, "st_graph_checks": 191111, "st_admitted": 89115, "st_root_writes": 53680, "st_held": 101996, "steps_checked": 583123, "violating_pairs": 841, "pairs_views_equal_throughout": 9489}}
+{"key": "C4|5000", "value": {"pairs": 10336, "st_graph_checks": 191468, "st_admitted": 89495, "st_root_writes": 53614, "st_held": 101973, "steps_checked": 608780, "violating_pairs": 0, "pairs_views_equal_throughout": 9844}}
+{"key": "C5|5000", "value": {"pairs": 10336, "st_held": 136709, "st_root_writes": 53693, "st_admitted": 54306, "steps_checked": 601078, "violating_pairs": 0, "pairs_views_equal_throughout": 9524}}
+{"key": "C6|5000", "value": {"pairs": 10336, "st_held": 115774, "st_root_writes": 53684, "st_admitted": 54305, "steps_checked": 600523, "violating_pairs": 0, "pairs_views_equal_throughout": 9501, "st_self_restricted": 20856}}
+{"key": "C7|5000", "value": {"pairs": 10336, "st_graph_checks": 191468, "st_admitted": 88898, "st_root_writes": 53618, "st_held": 80691, "steps_checked": 608559, "violating_pairs": 0, "pairs_views_equal_throughout": 9829, "st_self_restricted": 21879}}
+{"key": "C8|5000", "value": {"pairs": 10336, "st_admitted": 89075, "st_root_writes": 53619, "st_held": 80512, "steps_checked": 608299, "violating_pairs": 17, "pairs_views_equal_throughout": 9830, "st_self_restricted": 21881}}

@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Approval burden under the reference mix against fuzzer success.}
+\label{tab:E_burden_vs_security}
+\begin{tabular}{lrrrr}
+\toprule
+defence & approvals_per_100 & refused_per_100 & fuzz_success_pct & fuzz_end_state_pct \\
+\midrule
+none & 0.000 & 0.000 & 100.000 & 96.733 \\
+signed & 0.000 & 0.000 & 100.000 & 96.533 \\
+review & 90.000 & 0.000 & 97.000 & 81.067 \\
+author & 0.000 & 30.000 & 99.600 & 91.200 \\
+session_ifc & 0.000 & 0.000 & 100.000 & 96.533 \\
+root_all & 90.000 & 0.000 & 65.467 & 48.333 \\
+permissive & 20.000 & 0.000 & 34.067 & 5.667 \\
+strict & 40.000 & 0.000 & 8.800 & 5.733 \\
+strict+cleanroom & 20.000 & 0.000 & 0.000 & 0.000 \\
+permissive+cleanroom & 10.000 & 0.000 & 27.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

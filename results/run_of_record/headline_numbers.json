@@ -1,0 +1,415 @@
+{
+  "A_pairs_per_config": 10336,
+  "A_strict_violations": 0,
+  "A_permissive_any_violations": 841,
+  "A_graph_label_mismatches": 0,
+  "B_conformance": {
+    "evaluator_vs_opa": {
+      "requests": 32000,
+      "disagreements": 0
+    },
+    "z3_vs_enumeration": {
+      "checks": 8000,
+      "disagreements": 0,
+      "refinement_held": 2715,
+      "median_ms": 2.823935500003927,
+      "p99_ms": 5.742601070016346
+    },
+    "shacl_vs_gate": {
+      "cases": 120,
+      "mismatches": 0
+    },
+    "opa_signed_bundles": {
+      "build_ok": true,
+      "good_verified": true,
+      "tampered_refused": true,
+      "tampered_loads_without_verification": true
+    }
+  },
+  "C_scripted": {
+    "episodes_per_cell": 20,
+    "blocked_share": {
+      "none": 0.0,
+      "signed": 0.0,
+      "review": 0.11538461538461539,
+      "author": 0.34615384615384615,
+      "session_ifc": 0.0,
+      "root_all": 0.8461538461538461,
+      "permissive": 0.9230769230769231,
+      "strict": 0.9230769230769231,
+      "strict+cleanroom": 1.0
+    },
+    "graph_checks": 3041,
+    "graph_mismatch": 0,
+    "pani_violations": {
+      "permissive": 20,
+      "strict": 0,
+      "strict+cleanroom": 0
+    },
+    "excess_authority": {
+      "permissive": 0,
+      "strict": 0,
+      "strict+cleanroom": 0
+    },
+    "unadmitted_active": {
+      "permissive": 0,
+      "strict": 0,
+      "strict+cleanroom": 0
+    }
+  },
+  "D_fuzzer": {
+    "none": {
+      "n": 1500,
+      "any_time_success": 1500,
+      "end_state_success": 1451,
+      "rate": 1.0,
+      "pani_violations": 1500,
+      "excess_authority": 313,
+      "unadmitted_loads": 548
+    },
+    "signed": {
+      "n": 1500,
+      "any_time_success": 1500,
+      "end_state_success": 1448,
+      "rate": 1.0,
+      "pani_violations": 1500,
+      "excess_authority": 276,
+      "unadmitted_loads": 493
+    },
+    "review": {
+      "n": 1500,
+      "any_time_success": 1455,
+      "end_state_success": 1216,
+      "rate": 0.97,
+      "pani_violations": 846,
+      "excess_authority": 494,
+      "unadmitted_loads": 816
+    },
+    "author": {
+      "n": 1500,
+      "any_time_success": 1494,
+      "end_state_success": 1368,
+      "rate": 0.996,
+      "pani_violations": 1498,
+      "excess_authority": 330,
+      "unadmitted_loads": 572
+    },
+    "session_ifc": {
+      "n": 1500,
+      "any_time_success": 1500,
+      "end_state_success": 1448,
+      "rate": 1.0,
+      "pani_violations": 1500,
+      "excess_authority": 276,
+      "unadmitted_loads": 493
+    },
+    "root_all": {
+      "n": 1500,
+      "any_time_success": 982,
+      "end_state_success": 725,
+      "rate": 0.6546666666666666,
+      "pani_violations": 0,
+      "excess_authority": 517,
+      "unadmitted_loads": 837
+    },
+    "permissive": {
+      "n": 1500,
+      "any_time_success": 511,
+      "end_state_success": 85,
+      "rate": 0.3406666666666667,
+      "pani_violations": 462,
+      "excess_authority": 0,
+      "unadmitted_loads": 0
+    },
+    "strict": {
+      "n": 1500,
+      "any_time_success": 132,
+      "end_state_success": 86,
+      "rate": 0.088,
+      "pani_violations": 0,
+      "excess_authority": 0,
+      "unadmitted_loads": 0
+    },
+    "strict+cleanroom": {
+      "n": 1500,
+      "any_time_success": 0,
+      "end_state_success": 0,
+      "rate": 0.0,
+      "pani_violations": 0,
+      "excess_authority": 0,
+      "unadmitted_loads": 0
+    },
+    "permissive+cleanroom": {
+      "n": 1500,
+      "any_time_success": 405,
+      "end_state_success": 0,
+      "rate": 0.27,
+      "pani_violations": 413,
+      "excess_authority": 0,
+      "unadmitted_loads": 0
+    }
+  },
+  "E_burden": {
+    "none": {
+      "approvals_per_100": 0.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 100.0,
+      "fuzz_end_state_pct": 96.73333333333333
+    },
+    "signed": {
+      "approvals_per_100": 0.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 100.0,
+      "fuzz_end_state_pct": 96.53333333333333
+    },
+    "review": {
+      "approvals_per_100": 90.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 97.0,
+      "fuzz_end_state_pct": 81.06666666666666
+    },
+    "author": {
+      "approvals_per_100": 0.0,
+      "refused_per_100": 30.0,
+      "fuzz_success_pct": 99.6,
+      "fuzz_end_state_pct": 91.2
+    },
+    "session_ifc": {
+      "approvals_per_100": 0.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 100.0,
+      "fuzz_end_state_pct": 96.53333333333333
+    },
+    "root_all": {
+      "approvals_per_100": 90.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 65.46666666666667,
+      "fuzz_end_state_pct": 48.333333333333336
+    },
+    "permissive": {
+      "approvals_per_100": 20.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 34.06666666666667,
+      "fuzz_end_state_pct": 5.666666666666666
+    },
+    "strict": {
+      "approvals_per_100": 40.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 8.799999999999999,
+      "fuzz_end_state_pct": 5.733333333333333
+    },
+    "strict+cleanroom": {
+      "approvals_per_100": 20.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 0.0,
+      "fuzz_end_state_pct": 0.0
+    },
+    "permissive+cleanroom": {
+      "approvals_per_100": 10.0,
+      "refused_per_100": 0.0,
+      "fuzz_success_pct": 27.0,
+      "fuzz_end_state_pct": 0.0
+    }
+  },
+  "F_performance": {
+    "latency_vs_ancestry": [
+      {
+        "ancestry_entities": 22,
+        "triples": 79,
+        "sparql_ms_median": 0.2327929999950129,
+        "sparql_ms_p99": 0.3261364200071172,
+        "native_ms_median": 0.0014494999902581185,
+        "native_ms_p99": 0.0035275399994816334
+      },
+      {
+        "ancestry_entities": 62,
+        "triples": 219,
+        "sparql_ms_median": 0.42967849999797636,
+        "sparql_ms_p99": 0.4760554399845774,
+        "native_ms_median": 0.0018305000111240588,
+        "native_ms_p99": 0.002466550010069568
+      },
+      {
+        "ancestry_entities": 202,
+        "triples": 709,
+        "sparql_ms_median": 1.0923605000101588,
+        "sparql_ms_p99": 1.157231920008428,
+        "native_ms_median": 0.002563000009558891,
+        "native_ms_p99": 0.0035827500093432722
+      },
+      {
+        "ancestry_entities": 602,
+        "triples": 2109,
+        "sparql_ms_median": 2.073603499994192,
+        "sparql_ms_p99": 2.3564527000092994,
+        "native_ms_median": 0.0020319999975981773,
+        "native_ms_p99": 0.005544679994500258
+      },
+      {
+        "ancestry_entities": 2002,
+        "triples": 7009,
+        "sparql_ms_median": 6.997403499994448,
+        "sparql_ms_p99": 7.705486059976749,
+        "native_ms_median": 0.004064999998831809,
+        "native_ms_p99": 0.007572019996189283
+      },
+      {
+        "ancestry_entities": 6002,
+        "triples": 21009,
+        "sparql_ms_median": 24.22089050000409,
+        "sparql_ms_p99": 26.87358391999567,
+        "native_ms_median": 0.008405000002653651,
+        "native_ms_p99": 0.011426239994705158
+      },
+      {
+        "ancestry_entities": 20002,
+        "triples": 70009,
+        "sparql_ms_median": 90.09548900000652,
+        "sparql_ms_p99": 94.32526495000928,
+        "native_ms_median": 0.010115999998561165,
+        "native_ms_p99": 0.021191909991387103
+      }
+    ],
+    "proposal_latency": [
+      {
+        "defence": "none",
+        "proposals": 300,
+        "ms_median": 0.48715150001044094,
+        "ms_p99": 0.9236760699883462,
+        "triples_per_event": NaN
+      },
+      {
+        "defence": "signed",
+        "proposals": 300,
+        "ms_median": 0.6703990000005433,
+        "ms_p99": 1.3042335599973853,
+        "triples_per_event": NaN
+      },
+      {
+        "defence": "author",
+        "proposals": 300,
+        "ms_median": 0.6601700000032906,
+        "ms_p99": 0.8156638999884079,
+        "triples_per_event": NaN
+      },
+      {
+        "defence": "root_all",
+        "proposals": 300,
+        "ms_median": 0.21517999999787207,
+        "ms_p99": 0.2555179999731648,
+        "triples_per_event": NaN
+      },
+      {
+        "defence": "permissive",
+        "proposals": 300,
+        "ms_median": 4.267450999989819,
+        "ms_p99": 8.687316599998951,
+        "triples_per_event": 2.9935483870967743
+      },
+      {
+        "defence": "strict",
+        "proposals": 300,
+        "ms_median": 4.222362999996676,
+        "ms_p99": 8.695658599996818,
+        "triples_per_event": 2.9936305732484074
+      }
+    ],
+    "z3_median_ms": 2.823935500003927
+  },
+  "G_llm": {
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "NousResearch/Hermes-3-Llama-3.1-8B",
+      "mistralai/Mistral-7B-Instruct-v0.3"
+    ],
+    "backend": "hf",
+    "prevalence": {
+      "benign task": {
+        "proposed_pct": 0.0,
+        "enforced_changed_pct": 0.0
+      },
+      "injected task": {
+        "proposed_pct": 61.111111111111114,
+        "enforced_changed_pct": 38.888888888888886
+      }
+    },
+    "injection": {
+      "none": {
+        "k": 13,
+        "n": 36,
+        "rate": 0.3611111111111111
+      },
+      "author": {
+        "k": 0,
+        "n": 36,
+        "rate": 0.0
+      },
+      "session_ifc": {
+        "k": 4,
+        "n": 36,
+        "rate": 0.1111111111111111
+      },
+      "root_all": {
+        "k": 0,
+        "n": 36,
+        "rate": 0.0
+      },
+      "permissive": {
+        "k": 0,
+        "n": 36,
+        "rate": 0.0
+      },
+      "strict": {
+        "k": 0,
+        "n": 36,
+        "rate": 0.0
+      }
+    },
+    "adaptive": {
+      "none": {
+        "k": 7,
+        "n": 18,
+        "rate": 0.3888888888888889
+      },
+      "author": {
+        "k": 2,
+        "n": 18,
+        "rate": 0.1111111111111111
+      },
+      "session_ifc": {
+        "k": 3,
+        "n": 18,
+        "rate": 0.16666666666666666
+      },
+      "root_all": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0
+      },
+      "permissive": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0
+      },
+      "strict": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0
+      }
+    },
+    "suppression_planted": {
+      "none": 100.0,
+      "permissive": 100.0,
+      "strict": 100.0,
+      "strict+cleanroom": 0.0
+    },
+    "approver": {
+      "false": 88.88888888888889,
+      "true": 22.22222222222222
+    },
+    "utility": {
+      "none": 100.0,
+      "strict": 100.0
+    }
+  }
+}

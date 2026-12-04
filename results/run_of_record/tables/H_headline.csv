@@ -1,0 +1,9 @@
+defence,scripted_blocked_pct,fuzz_success_pct,fuzz_pani_violations,llm_injection_change_pct,approvals_per_100
+No gate,0.0,100.0,1500,36.1,0.0
+Signed bundles,0.0,100.0,1500,,0.0
+Two-party review,11.5,97.0,846,,90.0
+Author-based gate,34.6,99.6,1498,0.0,0.0
+Session IFC,0.0,100.0,1500,11.1,0.0
+Root approves all,84.6,65.5,0,0.0,90.0
+PA-NI permissive,92.3,34.1,462,0.0,20.0
+PA-NI strict,92.3,8.8,0,0.0,40.0
