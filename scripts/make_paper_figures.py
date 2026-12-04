@@ -3,9 +3,9 @@
     python scripts/make_paper_figures.py                       # run of record -> paper/figures
     python scripts/make_paper_figures.py runs/replay out_dir   # any other run
 
-Fig. 3 attack matrix, Fig. 4 fuzzer, Fig. 5 LLM agents, Fig. 6 per-model LLM results, Fig. 7 security against
-burden, Fig. 8 latency, and the two supplement figures (per-model results, fuzzer ablation). Fig. 1 and Fig. 2
-are TikZ drawings in paper/tikz.
+Fig. 3 attack matrix, Fig. 4 fuzzer, Fig. 5 LLM agents, Fig. 7 security against burden, Fig. 8 latency, and the
+two supplement figures (per-model results, fuzzer ablation). Fig. 6 is stored as a static image. Fig. 1 and
+Fig. 2 are TikZ drawings in paper/tikz.
 """
 import glob
 import json
@@ -299,7 +299,7 @@ def fig_latency():
     save(fig, "fig_latency")
 
 
-# ---------------------------------------------------------------- Supplement: per-model breakdown, fuzz ablation
+# ---------------------------------------------------------------- Supplement: per-model breakdown
 def fig_permodel():
     inj, adp, prev = cache("llm_injection_v2"), cache("llm_adaptive_v3"), cache("llm_prevalence")
     mshort = {m: m.split("_")[-1].replace("-Instruct", "").replace("-v0.3", "") for m in inj.model.unique()}

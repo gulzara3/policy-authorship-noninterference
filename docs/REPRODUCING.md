@@ -100,8 +100,8 @@ Delete the folder to force a clean run.
 | Fig. 5 | prevalence with no defence | 22 of 36 proposed, 14 of 36 enforced | `G1_prevalence` |
 | Fig. 5 | injection changed enforced policy | none 13/36, session IFC 4/36, others 0/36 | `G3_injection_defence` |
 | Fig. 5 | adaptive red team | none 7/18, session IFC 3/18, author 2/18, others 0/18 | `G4_adaptive` |
-| Fig. 6 | injection and adaptive red-team outcomes by model | generated from the per-episode LLM cache | `llm_injection_v2`, `llm_adaptive_v3` |
-| Table IV | injection changed enforced policy | none 13/36, session IFC 4/36, others 0/36 | `G3_injection_defence` |
+| Fig. 6 | results per model | stored image; counts in `paper/figures/S_permodel.csv` | counts written by `scripts/make_paper_figures.py` |
+| Table IV | outcome of each kind of legitimate update under each defence | applied directly, root approval or refused | `E_legitimate_updates` |
 | Fig. 7 | root approvals per 100 updates | permissive 20, strict 40, strict + clean room 20 | `E_burden_vs_security` |
 | Fig. 8 | label query latency | 0.23 ms at 22 entities, 7.0 ms at 2,002, 90 ms at 20,002 | `F_latency_vs_ancestry` |
 | Sec. VII-G | proposal latency under PA-NI | 4.2 to 4.3 ms median, 8.7 ms p99 | `F_proposal_latency` |
@@ -116,8 +116,8 @@ python scripts/make_paper_figures.py                 # run of record -> paper/fi
 python scripts/make_paper_figures.py runs/replay out # any other run
 ```
 
-Fig. 1 and Fig. 2 are TikZ drawings; see [`paper/README.md`](../paper/README.md). Fig. 6 is the per-model
-breakdown generated from the cached LLM episodes.
+Fig. 1 and Fig. 2 are TikZ drawings; see [`paper/README.md`](../paper/README.md). Fig. 6 is stored as an
+image; the corresponding per-model counts are written to `paper/figures/S_permodel.csv`.
 
 ## Profiles
 
