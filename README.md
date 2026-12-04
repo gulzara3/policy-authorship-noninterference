@@ -3,8 +3,7 @@
 Code, data and results for the paper
 
 > **Policy-Authorship Noninterference: Keeping Agents from Writing the Rules That Govern Them**
-> Submitted to IEEE Transactions on Dependable and Secure Computing, special issue on Trust, Privacy, and
-> Security in Intelligent and Agentic Systems.
+(Under Review)
 
 An AI agent that can edit files, open pull requests or message other tools can often change the policy that is
 supposed to constrain it. PA-NI is a noninterference property for that problem: the policy that governs an agent
