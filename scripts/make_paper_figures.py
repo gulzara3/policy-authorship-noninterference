@@ -3,8 +3,9 @@
     python scripts/make_paper_figures.py                       # run of record -> paper/figures
     python scripts/make_paper_figures.py runs/replay out_dir   # any other run
 
-Fig. 3 attack matrix, Fig. 4 fuzzer, Fig. 5 LLM agents, Fig. 6 security against burden, Fig. 7 latency, and the
-two supplement figures (per-model results, fuzzer ablation). Fig. 1 and Fig. 2 are TikZ drawings in paper/tikz.
+Fig. 3 attack matrix, Fig. 4 fuzzer, Fig. 5 LLM agents, Fig. 6 per-model LLM results, Fig. 7 security against
+burden, Fig. 8 latency, and the two supplement figures (per-model results, fuzzer ablation). Fig. 1 and Fig. 2
+are TikZ drawings in paper/tikz.
 """
 import glob
 import json

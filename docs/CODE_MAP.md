@@ -20,9 +20,9 @@
 | Conformance (Sec. VII-A) | `pani.experiments.conformance` |
 | Scripted attacks, RQ2 (Sec. VII-C, Fig. 3) | `pani.attacks`, `pani.experiments.scripted` |
 | Adaptive fuzzer, RQ2 (Sec. VII-D, Fig. 4, Fig. S1) | `pani.fuzzer`, `pani.experiments.fuzzing` |
-| Language-model agents, RQ3 (Sec. VII-E, Fig. 5, Fig. S2) | `pani.llm`, `pani.experiments.llm_agents` |
-| Burden, RQ4 (Sec. VII-F, Fig. 6) | `pani.workloads`, `pani.experiments.legitimate_updates` |
-| Cost, RQ5 (Sec. VII-G, Fig. 7) | `pani.experiments.performance` |
+| Language-model agents, RQ3 (Sec. VII-E, Fig. 5, Fig. 6, Table IV) | `pani.llm`, `pani.experiments.llm_agents`; per-model figure from cached episodes |
+| Burden, RQ4 (Sec. VII-F, Fig. 7) | `pani.workloads`, `pani.experiments.legitimate_updates` |
+| Cost, RQ5 (Sec. VII-G, Fig. 8) | `pani.experiments.performance` |
 
 ## How a run flows
 
